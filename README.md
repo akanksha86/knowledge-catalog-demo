@@ -88,7 +88,7 @@ gcloud storage cp data/inventory.csv gs://kc-retail-demo-warehouse/raw/inventory
 
 #### Step 3: Grant Databricks Access to GCS (Storage Credentials)
 Configure Databricks Unity Catalog to read and write to the GCS bucket:
-1. Log into your Databricks Workspace (`1030582515160828.8.gcp.databricks.com`).
+1. Log into your Databricks Workspace 
 2. Navigate to **Catalog** -> **External Data** -> **Storage Credentials**.
 3. Create a Storage Credential. Databricks will generate a GCP Service Account email for this credential.
 4. Copy the GCP Service Account email and grant it permissions on your GCS bucket:
